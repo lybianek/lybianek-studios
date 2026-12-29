@@ -1,1 +1,12 @@
-{ "gry": {} }
+{
+  "gry": {
+    "green-blob": {
+      "plik": "green-blob-a8063935d58b.paczka",
+      "rozmiar": 765565,
+      "pobranie": 209307,
+      "sha256": "a8063935d58b26bc930ca55d4a0c601de4f6e7eb549016f4c2f3ed9f3a007236",
+      "wersja": "0.1.0",
+      "data": "2026-12-29T22:02:07.606Z"
+    }
+  }
+}
