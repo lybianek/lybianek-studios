@@ -90,5 +90,8 @@
     }
   },
   "kid": "74d883a44428b8c4",
-  "zamek": null
+  "zamek": {
+    "sol": "jPJB19DwzT/kXRfpCuwXZA==",
+    "dane": "AJ/M18/Cb/IyZLngQ2ifiplKUSj1UwGd4O0BId08AavyAxKsQudX2GqxrYtu/Sp2ESvgyP1W9ZNgGRnW"
+  }
 }
