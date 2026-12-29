@@ -1,1 +1,93 @@
-{ "gry": {} }
+{
+  "gry": {
+    "outlaw-signal": {
+      "plik": "outlaw-signal-b11a9d038e8c.paczka",
+      "rozmiar": 312702742,
+      "pobranie": 240743576,
+      "sha256": "b11a9d038e8cbab799e909a77cc6aef72a7fdc0f3f22b92f34733562d97dfa47",
+      "wersja": "0.0.0",
+      "data": "2026-12-29T22:14:10.754Z"
+    },
+    "obiekt-zero": {
+      "plik": "obiekt-zero-18323d03ce5e.paczka",
+      "rozmiar": 136181297,
+      "pobranie": 94481100,
+      "sha256": "18323d03ce5e9716d02f57d54002384d56d686ef44a7f60f0d555db2901c0876",
+      "wersja": "0.1.0",
+      "data": "2026-12-29T22:13:49.500Z"
+    },
+    "honey-valley": {
+      "plik": "honey-valley-1e9b50e1f218.paczka",
+      "rozmiar": 80437068,
+      "pobranie": 58368978,
+      "sha256": "1e9b50e1f2184ad67fce55ab463bbd59ab873d13b93b8ee125179ffe47782436",
+      "wersja": "1.0.0",
+      "data": "2026-12-29T22:14:15.733Z"
+    },
+    "janktech": {
+      "plik": "janktech-06e1e4f500d3.paczka",
+      "rozmiar": 31093728,
+      "pobranie": 23641717,
+      "sha256": "06e1e4f500d3c8404b41fbf97cdc64d81225624ae4b5270d22f71c1f0ca9da1e",
+      "wersja": "0.1.0",
+      "data": "2026-12-29T22:13:55.056Z"
+    },
+    "kundle": {
+      "plik": "kundle-712678e85575.paczka",
+      "rozmiar": 10187059,
+      "pobranie": 9694122,
+      "sha256": "712678e85575b0b52a7383e253a4e440c35b1c4b18a1dd917a8273ef09bbaee7",
+      "wersja": "0.2.0",
+      "data": "2026-12-29T22:13:58.578Z"
+    },
+    "szkieletor": {
+      "plik": "szkieletor-189be36ba221.paczka",
+      "rozmiar": 1114374,
+      "pobranie": 319201,
+      "sha256": "189be36ba22139674e3280f0405111980895cae5fa21bee2a537a786f0db42b8",
+      "wersja": "0.0.0",
+      "data": "2026-12-29T22:14:01.081Z"
+    },
+    "survival": {
+      "plik": "survival-e199909e00c6.paczka",
+      "rozmiar": 1036310,
+      "pobranie": 308813,
+      "sha256": "e199909e00c6300f2a44a813ddd306f7799ce88b5840c916ef914ede0499f9f8",
+      "wersja": "3.0.0",
+      "data": "2026-12-29T22:14:02.902Z"
+    },
+    "nocna-sesja": {
+      "plik": "nocna-sesja-00a9b66f943e.paczka",
+      "rozmiar": 1145609,
+      "pobranie": 507173,
+      "sha256": "00a9b66f943e67ad943a56940cb1fb8856c3542ec78589f8b7a37b4c4fdcf6d3",
+      "wersja": "0.0.0",
+      "data": "2026-12-29T22:14:04.533Z"
+    },
+    "wezel-9": {
+      "plik": "wezel-9-a33c58d4e8d0.paczka",
+      "rozmiar": 690852,
+      "pobranie": 189773,
+      "sha256": "a33c58d4e8d03b99b6912ea905a8dd66de820ae01c35c2d8efbcb5865b8269e8",
+      "wersja": null,
+      "data": "2026-12-29T22:14:06.198Z"
+    },
+    "nocny-handel": {
+      "plik": "nocny-handel-5d8cff39cf0b.paczka",
+      "rozmiar": 615305,
+      "pobranie": 162357,
+      "sha256": "5d8cff39cf0b08818e5024df103d085c80a935c520174321baac76b23ddd09da",
+      "wersja": "0.0.0",
+      "data": "2026-12-29T22:14:07.617Z"
+    },
+    "green-blob": {
+      "plik": "green-blob-480e5ea013c4.paczka",
+      "rozmiar": 765565,
+      "pobranie": 209335,
+      "sha256": "480e5ea013c4370ae808842486cd58b4c8521cf62191d68440e2122b137ece0d",
+      "wersja": "0.1.0",
+      "data": "2026-12-29T22:14:09.318Z"
+    }
+  },
+  "kid": "74d883a44428b8c4"
+}
