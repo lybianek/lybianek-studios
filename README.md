@@ -1,6 +1,6 @@
 # Lybianek Studios
 
-Launcher z grami Lybianek Studios na Windowsa. Gry pobierasz i aktualizujesz w środku, jednym przyciskiem.
+Launcher z grami Lybianek Studios na Windowsa. Gry pobierasz i aktualizujesz w środku, jednym przyciskiem. Do pobrania gier potrzebne jest hasło od autora.
 
 **[Pobierz najnowszy instalator](https://github.com/lybianek/lybianek-studios/releases/tag/launcher)** (plik `Lybianek-Studios-….exe`)
 
@@ -8,8 +8,8 @@ Przy pierwszym uruchomieniu Windows może pokazać „Nieznany wydawca”, bo pl
 
 ## Co tu leży
 
-- `katalog.json`: aktualne wersje gier wraz z sumami kontrolnymi
-- wydanie `gry`: paczki gier, które pobiera launcher
+- `katalog2.json`: aktualne wersje gier wraz z sumami kontrolnymi (`katalog.json` zostaje pusty dla launchera 1.1)
+- wydanie `gry`: zaszyfrowane paczki gier, które pobiera launcher
 - wydanie `launcher`: instalator i pliki jego aktualizacji
 
 ## Autorzy zasobów
