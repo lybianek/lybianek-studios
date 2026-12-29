@@ -89,5 +89,9 @@
       "data": "2026-12-29T22:14:09.318Z"
     }
   },
-  "kid": "74d883a44428b8c4"
+  "kid": "74d883a44428b8c4",
+  "zamek": {
+    "sol": "GtzebxghZkfHcHcSB84oZA==",
+    "dane": "o6KQfv4uRhfb2sqHMmkxpsYqXXkCbjT0IhmSc65NTqf6F97O9TSa+8QxIv57kfnQlLxS0L/Q15+Iur7w"
+  }
 }
