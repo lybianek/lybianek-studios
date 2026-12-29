@@ -79,6 +79,14 @@
       "sha256": "9b1d8b4ca155c0768a287e6ba4bde1866f4d276ef8cc25acb8b6b6dc88cdff27",
       "wersja": "0.0.0",
       "data": "2026-12-29T22:02:46.908Z"
+    },
+    "outlaw-signal": {
+      "plik": "outlaw-signal-9bd891a678e0.paczka",
+      "rozmiar": 312702742,
+      "pobranie": 240743548,
+      "sha256": "9bd891a678e084199a14d74decae12b73a3b881f9a44a973dbf1191376b83144",
+      "wersja": "0.0.0",
+      "data": "2026-12-29T22:09:05.460Z"
     }
   }
 }
