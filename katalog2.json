@@ -33,12 +33,12 @@
       "data": "2026-12-29T22:13:55.056Z"
     },
     "kundle": {
-      "plik": "kundle-8b834c6159d9.paczka",
-      "rozmiar": 115488642,
-      "pobranie": 85544943,
-      "sha256": "8b834c6159d955815aa9576270b359060c185d288c6cd5de567e1b085c18456d",
+      "plik": "kundle-01d26a7ca1dc.paczka",
+      "rozmiar": 115488751,
+      "pobranie": 85545006,
+      "sha256": "01d26a7ca1dc7bed277b3727c0a3203454ef1549da50599153ca0954c1367577",
       "wersja": "0.2.0",
-      "data": "2026-12-30T02:44:28.294Z"
+      "data": "2026-12-30T02:57:32.702Z"
     },
     "szkieletor": {
       "plik": "szkieletor-189be36ba221.paczka",
